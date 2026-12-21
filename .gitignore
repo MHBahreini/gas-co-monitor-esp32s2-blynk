@@ -1,0 +1,10 @@
+# Secrets (keep local only)
+secrets.h
+secrets.h.enc
+*.secret
+
+# Arduino / build artifacts
+*.bin
+*.elf
+*.map
+build/
